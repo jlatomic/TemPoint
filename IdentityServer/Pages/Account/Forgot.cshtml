@@ -1,0 +1,25 @@
+@model softvertical.tempoint.IdentityServer.Controllers.ForgotVm
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TEMPoint – Restaurar contraseña</title>
+<link rel="stylesheet" href="/css/login.css" />
+</head>
+<body>
+  <div class="login-card">
+    <div class="brand"><div class="logo">TP</div><div class="title">TEMPoint</div></div>
+    <form method="post" action="/account/forgot">
+      <input type="hidden" name="ReturnUrl" value="@Model.ReturnUrl" />
+      <div class="field">
+        <label>USUARIO o EMAIL</label>
+        <input name="UserNameOrEmail" type="text" placeholder="Tu usuario o email" required />
+      </div>
+      <div class="actions"><button class="primary" type="submit">Enviar enlace</button></div>
+      <div class="links"><a href="/account/login">Volver a iniciar sesión</a></div>
+    </form>
+  </div>
+</body>
+</html>

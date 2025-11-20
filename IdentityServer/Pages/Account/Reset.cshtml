@@ -1,0 +1,24 @@
+@model softvertical.tempoint.IdentityServer.Controllers.ResetVm
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TEMPoint – Restablecer contraseña</title>
+<link rel="stylesheet" href="/css/login.css" />
+</head>
+<body>
+  <div class="login-card">
+    <div class="brand"><div class="logo">TP</div><div class="title">TEMPoint</div></div>
+    <form method="post" action="/account/reset">
+      <input type="hidden" name="ReturnUrl" value="@Model.ReturnUrl" />
+      <input type="hidden" name="Email" value="@Model.Email" />
+      <input type="hidden" name="Token" value="@Model.Token" />
+      <div class="field"><label>NUEVA CONTRASEÑA</label><input name="NewPassword" type="password" placeholder="Nueva contraseña" required /></div>
+      <div class="actions"><button class="primary" type="submit">Guardar</button></div>
+      <div class="links"><a href="/account/login">Cancelar</a></div>
+    </form>
+  </div>
+</body>
+</html>

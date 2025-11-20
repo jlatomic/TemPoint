@@ -1,0 +1,6 @@
+@page "/"
+@using Microsoft.AspNetCore.Authorization
+@attribute [Authorize(Policy = "UserOrAdmin")]
+<h1>Bienvenido a TEMPoint</h1>
+<p>Has iniciado sesión correctamente.</p>
+<p><strong>Solo Admin:</strong> Contenido protegido por política <code>AdminOnly</code>.</p>

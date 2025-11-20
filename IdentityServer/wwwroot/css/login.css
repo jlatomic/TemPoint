@@ -1,0 +1,16 @@
+body{background:#f5f7fb;font-family:Segoe UI,Roboto,Arial,sans-serif;margin:0;padding:40px;}
+.login-card{max-width:520px;margin:40px auto;background:#fff;border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.08);overflow:hidden;border:1px solid #e8edf5}
+.brand{display:flex;align-items:center;gap:16px;padding:24px}
+.logo{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#0bb29b 0%, #ffb347 100%);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.title{font-size:36px;font-weight:700;color:#333}
+form{background:#006b80;color:#fff;padding:28px}
+.field{display:flex;align-items:center;gap:16px;margin:18px 0;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:8px}
+.field label{width:130px;font-size:12px;letter-spacing:.08em;color:#bfe6ee}
+.field input{flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:16px;padding:6px}
+.field input::placeholder{color:#cdeaf0}
+.field .toggle{cursor:pointer;padding:6px}
+.actions{display:flex;justify-content:flex-end;margin-top:10px}
+button.primary{background:#00b3c4;border:none;color:#00343d;padding:10px 16px;border-radius:22px;font-weight:700;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+button.primary:hover{filter:brightness(1.05)}
+.links{margin-top:16px;text-align:center}
+.links a{color:#d6f6fb;text-decoration:underline}

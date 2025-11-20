@@ -1,0 +1,32 @@
+@model softvertical.tempoint.IdentityServer.Controllers.LoginVm
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TEMPoint – Iniciar sesión</title>
+<link rel="stylesheet" href="/css/login.css" />
+</head>
+<body>
+  <div class="login-card">
+    <div class="brand">
+      <div class="logo">TP</div>
+      <div class="title">TEMPoint</div>
+    </div>
+    <form method="post" action="/account/login/identify">
+      <input type="hidden" name="ReturnUrl" value="@Model.ReturnUrl" />
+      <div class="field">
+        <label>USUARIO</label>
+        <input name="UserName" type="text" placeholder="Usuario autorizado" autocomplete="username" required />
+      </div>
+      <div class="actions">
+        <button class="primary" type="submit" title="Continuar">Entrar</button>
+      </div>
+      <div class="links">
+        <a href="/account/forgot">Restaurar contraseña</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

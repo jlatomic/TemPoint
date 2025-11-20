@@ -1,0 +1,10 @@
+@page "/admin"
+@attribute [Authorize(Policy = "AdminOnly")]
+@using Microsoft.AspNetCore.Authorization
+
+<h1>Panel de Administración</h1>
+<p>Solo usuarios con rol <strong>Admin</strong> pueden ver esta página.</p>
+<ul>
+  <li>Ejemplo de política aplicada: <code>AdminOnly</code></li>
+  <li>Prueba acceder con usuario estándar para verificar que la autorización funciona.</li>
+</ul>
